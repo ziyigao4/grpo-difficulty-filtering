@@ -1,0 +1,10 @@
+# Versions used for all reported runs (Python 3.13, CUDA 13.0, NVIDIA driver 595).
+# vllm pins torch 2.14.0 (CUDA 13.0 wheels) and transformers.
+vllm==0.34.0
+trl[peft]==1.19.0
+peft==0.22.0
+datasets
+rich
+math-verify
+matplotlib
+numpy

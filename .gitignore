@@ -1,0 +1,19 @@
+# raw artifacts (large) -- see docs/reproduce.md#raw-artifacts
+runs/
+results_passk/
+analysis/
+logs/
+results/*.json
+*.parquet
+wandb/
+# environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# secrets
+*.pem
+xfer
+xfer.pub
+.ssh/
